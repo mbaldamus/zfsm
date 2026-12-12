@@ -36,3 +36,5 @@ ZFSM in and of itself does not induce any heap usage at all.
 - Configurable error handling.
 - Free and open source, generous Apache 2.0 license.
 - Inspired by the SyncChart approach to hierarchical finite state machines.
+
+The ZFSM homepage with complete documentation is located at mbaldamus.com/zfsm . 
